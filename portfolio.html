@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pardhu | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f0f0f;
+  color:white;
+}
+
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.8);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:space-between;
+  padding:15px 10%;
+  z-index:1000;
+}
+
+nav h2{
+  color:#00f5ff;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#00f5ff;
+}
+
+section{
+  min-height:100vh;
+  padding:120px 10% 60px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.hero{
+  text-align:center;
+}
+
+.hero h1{
+  font-size:50px;
+  background:linear-gradient(90deg,#00f5ff,#ff00c8);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:20px;
+  opacity:0.8;
+}
+
+.btn{
+  margin-top:20px;
+  padding:10px 25px;
+  border:none;
+  background:#00f5ff;
+  color:black;
+  font-weight:600;
+  cursor:pointer;
+  border-radius:30px;
+  transition:0.3s;
+  text-decoration:none;
+  display:inline-block;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+h2{
+  margin-bottom:20px;
+  font-size:32px;
+  color:#00f5ff;
+}
+
+.card{
+  background:#1a1a1a;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px rgba(0,245,255,0.4);
+}
+
+.skills span{
+  display:inline-block;
+  background:#222;
+  padding:8px 15px;
+  margin:5px;
+  border-radius:20px;
+  font-size:14px;
+}
+
+.contact i{
+  margin-right:10px;
+  color:#00f5ff;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111;
+  font-size:14px;
+  opacity:0.7;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:35px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Pardhu</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <h1>Kaskurthi Pardhu</h1>
+  <p>Aspiring Software Developer | Web Developer</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+   I am a motivated B.Tech student specializing in web development with hands-on experience in HTML, CSS, and JavaScript. I have built small projects to strengthen my practical skills and understanding of responsive design. I am looking for an entry-level web developer role where I can apply my knowledge and continuously improve in a professional environment.
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+     <span>JavaScript</span>
+    <span>DBMS</span>
+    <span>C</span>
+    <span>Java</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Telemedicine Platform</h3>
+    Online healthcare platform for booking appointments and virtual consultation.
+  </div>
+
+  <div class="card">
+    <h3>Automatic Bell System</h3>
+    An automated bell ringing system designed for schools or colleges 
+    to ring bells automatically based on predefined schedules using programming logic.
+  </div>
+
+  <div class="card">
+    <h3>E-Cart Website</h3>
+    Online shopping web application with product listing and cart functionality.
+    Technologies Used: HTML, CSS, JavaScript.
+  </div>
+
+  <div class="card">
+    <h3>Self Portfolio Website</h3>
+    Personal responsive portfolio website built using HTML & CSS 
+    to showcase skills and projects.
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card contact">
+    <p><i class="fa-solid fa-envelope"></i> kaskurthipardhu@gmail.com</p>
+    <p><i class="fa-brands fa-linkedin"></i> www.linkedin.com/in/
+kasukurthi-pardhu-871831337</p>
+    <p><i class="fa-brands fa-github"></i> https://github.com/pardhu630</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Pardhu | Designed with 💻
+</footer>
+
+</body>
+</html>
